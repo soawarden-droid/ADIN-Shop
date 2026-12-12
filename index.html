@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADIN Shop — Simple tools that work offline</title>
+<meta name="description" content="ADIN Shop: simple offline tools for small shops, clinics, learners and data work. Try the free demo first. Buy by WhatsApp.">
+<style>
+:root{--bg:#0b0e14;--card:#141a26;--card2:#1a2233;--text:#f2f5fa;--muted:#a9b4c6;--line:#27324a;--accent:#35d0a5;--accent2:#5aa9ff;--warn:#ffcf6b;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 500px at 80% -10%,#173a5e 0,transparent 60%),radial-gradient(700px 400px at 0 0,#0f3a30 0,transparent 55%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent2)}img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 64px}
+header{padding:28px 0 8px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.14em;font-size:20px}.logo span{color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:15px}nav a:hover{color:var(--text)}
+.hero{padding:44px 0 26px;text-align:center}
+.hero h1{font-size:clamp(32px,6vw,54px);line-height:1.12;margin:0 0 14px}
+.hero p{color:var(--muted);font-size:clamp(16px,2.4vw,20px);max-width:680px;margin:0 auto}
+.badges{margin-top:20px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.badge{border:1px solid var(--line);background:rgba(20,26,38,.8);color:var(--muted);border-radius:999px;padding:5px 13px;font-size:13px}
+h2{font-size:clamp(24px,4vw,32px);margin:52px 0 6px}
+.sub{color:var(--muted);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:16/10;object-fit:cover;object-position:top;width:100%;border-bottom:1px solid var(--line)}
+.card .body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{margin:0;font-size:21px}
+.tag{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border:1px solid #1f5c4a;border-radius:999px;padding:2px 10px}
+.tag.free{color:var(--warn);border-color:#6b5a26}
+.card p{margin:0;color:var(--muted)}
+.card ul{margin:4px 0;padding-left:20px;color:var(--muted)}
+.honest{font-size:13.5px;color:var(--warn);background:rgba(255,207,107,.07);border:1px solid rgba(255,207,107,.25);border-radius:10px;padding:8px 11px}
+.price{font-size:28px;font-weight:800;margin-top:auto;padding-top:8px}
+.price small{font-size:14px;color:var(--muted);font-weight:400}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:12px;padding:12px 18px;font-size:15px;text-align:center}
+.btn.buy{background:#22c55e;color:#06240f;flex:1}
+.btn.buy:hover{background:#2fe07a}
+.btn.demo{border:1px solid var(--line);color:var(--text);background:transparent}
+.btn.demo:hover{border-color:var(--accent2)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.step .n{width:38px;height:38px;border-radius:50%;background:var(--accent);color:#04241a;font-weight:800;display:grid;place-items:center;font-size:18px;margin-bottom:10px}
+.step h3{margin:0 0 6px}.step p{margin:0;color:var(--muted)}
+.note{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-top:18px;color:var(--muted)}
+.note strong{color:var(--text)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--muted);margin:8px 0 2px}
+footer{margin-top:56px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:14px;text-align:center}
+@media(max-width:560px){nav a{margin-left:10px}.btn.buy{flex-basis:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">ADIN <span>SHOP</span></div>
+  <nav><a href="#products">Products</a><a href="#services">Services</a><a href="#how">How buying works</a><a href="#faq">FAQ</a></nav>
+</header>
+
+<section class="hero">
+  <h1>Simple tools.<br>They work offline.</h1>
+  <p>Small, honest software for shops, clinics, learners, and people who work with data. No account. No monthly fee. Your data stays on your device.</p>
+  <div class="badges">
+    <span class="badge">Try the free demo first</span>
+    <span class="badge">One-time price</span>
+    <span class="badge">Works on phone &amp; computer</span>
+    <span class="badge">Buy by WhatsApp</span>
+  </div>
+</section>
+
+<h2 id="products">Products</h2>
+<p class="sub">Tap “See demo” to try before you pay. Screenshots show clearly-labelled demo data, not real customers.</p>
+<div class="grid">
+
+  <article class="card">
+    <img src="assets/shop-ledger.png" alt="ADIN Shop Ledger screenshot with demo data" loading="lazy">
+    <div class="body">
+      <span class="tag">For small shops</span>
+      <h3>Shop Ledger</h3>
+      <p>A simple money book for your shop. See sales, expenses, profit, and who owes you money — in Afghani and dollars, on one screen.</p>
+      <ul><li>Add a sale or expense in seconds</li><li>Credit list: who took goods, who paid</li><li>7-day chart, month totals, CSV export &amp; backup</li></ul>
+      <p class="honest">Honest note: one file, one device. Data lives in your browser — use the backup button. It does not track stock.</p>
+      <div class="price">$29 <small>one time</small></div>
+      <div class="btns">
+        <a class="btn buy" href="https://wa.me/93797614321?text=Hello%20ADIN%2C%20I%20want%20to%20buy%20Shop%20Ledger%20(%2429).%20Please%20tell%20me%20how%20to%20pay.">Message ADIN on WhatsApp</a>
+        <a class="btn demo" href="https://github.com/soawarden-droid/ADIN-Shop-Ledger" target="_blank" rel="noopener">See demo</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="assets/csv-doctor.png" alt="ADIN CSV Doctor report screenshot" loading="lazy">
+    <div class="body">
+      <span class="tag">For data work</span>
+      <h3>CSV Doctor</h3>
+      <p>Is this CSV file safe to trust? One command gives a quality score (0–100), finds duplicates, missing cells and typos like <em>99999</em> instead of <em>120</em> — then writes a cleaned copy.</p>
+      <ul><li>Text, JSON, or shareable HTML report</li><li>Clean copy — your original is never touched</li><li>Python only, no installs, no network</li></ul>
+      <p class="honest">Honest note: the demo code is free on GitHub. The paid package is the ready-to-use zip, examples, and setup help.</p>
+      <div class="price">$14 <small>one time</small></div>
+      <div class="btns">
+        <a class="btn buy" href="https://wa.me/93797614321?text=Hello%20ADIN%2C%20I%20want%20to%20buy%20CSV%20Doctor%20(%2414).%20Please%20tell%20me%20how%20to%20pay.">Message ADIN on WhatsApp</a>
+        <a class="btn demo" href="https://github.com/soawarden-droid/ADIN-CSV-Doctor" target="_blank" rel="noopener">See demo</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="assets/clinic-queue.png" alt="ADIN Clinic Queue Board screenshot with demo patients" loading="lazy">
+    <div class="body">
+      <span class="tag">For small clinics</span>
+      <h3>Clinic Queue Board</h3>
+      <p>A waiting-room board in English and Dari. Add a patient, get a ticket number, press “Call next”. The big number can go on a TV screen.</p>
+      <ul><li>Urgent patients move up fairly</li><li>Estimated wait for every patient</li><li>English ⇄ Dari, right-to-left layout</li></ul>
+      <p class="honest">Honest note: one queue, one room, one device. It is not a medical record system and does not sync between devices.</p>
+      <div class="price">$69 <small>one time</small></div>
+      <div class="btns">
+        <a class="btn buy" href="https://wa.me/93797614321?text=Hello%20ADIN%2C%20I%20want%20to%20buy%20Clinic%20Queue%20Board%20(%2469).%20Please%20tell%20me%20how%20to%20pay.">Message ADIN on WhatsApp</a>
+        <a class="btn demo" href="https://github.com/soawarden-droid/ADIN-Clinic-Queue-Board" target="_blank" rel="noopener">See demo</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="assets/typing-dojo.png" alt="ADIN Typing Dojo screenshot" loading="lazy">
+    <div class="body">
+      <span class="tag free">Free</span>
+      <h3>Typing Dojo</h3>
+      <p>Type faster, step by step. Five levels — home row, easy words, sentences, punctuation, and real code — with honest speed scores and belt grades.</p>
+      <ul><li>Drills built from the keys you miss</li><li>Speed, accuracy, and progress chart</li><li>Works offline, no account</li></ul>
+      <p class="honest">Honest note: this one is free. Use it, share it, enjoy it.</p>
+      <div class="price">FREE</div>
+      <div class="btns">
+        <a class="btn buy" href="https://github.com/soawarden-droid/ADIN-Typing-Dojo" target="_blank" rel="noopener">Get it free on GitHub</a>
+        <a class="btn demo" href="https://wa.me/93797614321?text=Hello%20ADIN%2C%20I%20have%20a%20question%20about%20Typing%20Dojo.">Ask a question</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="assets/word-cards.png" alt="ADIN Word Cards Dari English flashcards screenshot" loading="lazy">
+    <div class="body">
+      <span class="tag">Learn Dari ⇄ English</span>
+      <h3>Word Cards</h3>
+      <p>200 everyday Dari and English words as flashcards. Flip the card, grade yourself, and the app brings each word back at the right time.</p>
+      <ul><li>8 topics, example sentences, pronunciation guide</li><li>Quiz mode, daily goal, streak</li><li>Works offline on phone or computer</li></ul>
+      <p class="honest">Honest note: one fixed deck of 200 beginner words. No audio yet. Progress lives in your browser.</p>
+      <div class="price">$9 <small>one time</small></div>
+      <div class="btns">
+        <a class="btn buy" href="https://wa.me/93797614321?text=Hello%20ADIN%2C%20I%20want%20to%20buy%20Word%20Cards%20(%249).%20Please%20tell%20me%20how%20to%20pay.">Message ADIN on WhatsApp</a>
+        <a class="btn demo" href="https://github.com/soawarden-droid/ADIN-Word-Cards" target="_blank" rel="noopener">See demo</a>
+      </div>
+    </div>
+  </article>
+
+</div>
+
+<h2 id="services">Services</h2>
+<p class="sub">Need something fixed or built? Message us first — you get a clear price before any work starts.</p>
+<div class="grid">
+
+  <article class="card"><div class="body">
+    <span class="tag">Service</span>
+    <h3>Android bug-fix</h3>
+    <p>Your Android app crashes, freezes, or does the wrong thing? We find the bug, fix it, and show you proof it works.</p>
+    <ul><li>Crash and error fixing</li><li>Small feature fixes</li><li>Clear report of what was wrong</li></ul>
+    <div class="price">$50–$150 <small>per fix, quoted first</small></div>
+    <div class="btns"><a class="btn buy" href="https://wa.me/93797614321?text=Hello%20ADIN%2C%20I%20need%20an%20Android%20bug-fix.%20My%20problem%20is%3A%20">Message ADIN on WhatsApp</a></div>
+  </div></article>
+
+  <article class="card"><div class="body">
+    <span class="tag">Service</span>
+    <h3>AI chatbot setup</h3>
+    <p>A simple AI chatbot for your business or website — answers common questions, in your words, with your information.</p>
+    <ul><li>Setup with your questions &amp; answers</li><li>Simple instructions for your team</li><li>Honest limits explained before you pay</li></ul>
+    <div class="price">$100–$300 <small>per setup, quoted first</small></div>
+    <div class="btns"><a class="btn buy" href="https://wa.me/93797614321?text=Hello%20ADIN%2C%20I%20want%20an%20AI%20chatbot%20setup%20for%20my%20business.">Message ADIN on WhatsApp</a></div>
+  </div></article>
+
+  <article class="card"><div class="body">
+    <span class="tag">Service</span>
+    <h3>Dari localization</h3>
+    <p>Make your app or website speak Dari — real Afghan Dari words, correct right-to-left layout, checked on screen.</p>
+    <ul><li>App and website text in Dari</li><li>RTL layout check</li><li>Price depends on size — ask for a quote</li></ul>
+    <div class="price">Quote <small>free, no obligation</small></div>
+    <div class="btns"><a class="btn buy" href="https://wa.me/93797614321?text=Hello%20ADIN%2C%20I%20want%20a%20quote%20for%20Dari%20localization.">Message ADIN on WhatsApp</a></div>
+  </div></article>
+
+</div>
+
+<h2 id="how">How buying works</h2>
+<p class="sub">Three simple steps. No account, no card form on this page.</p>
+<div class="steps">
+  <div class="step"><div class="n">1</div><h3>Message us</h3><p>Tap a green WhatsApp button. The message is already written — just send it. Ask any question first.</p></div>
+  <div class="step"><div class="n">2</div><h3>Pay</h3><p>We reply with payment details. You can pay with USDT (crypto dollar) — the wallet address is provided after you message us. There is no wallet address on this page, on purpose.</p></div>
+  <div class="step"><div class="n">3</div><h3>Get your file</h3><p>After payment, we send your product file and simple start instructions. Open it and use it — most tools need no install.</p></div>
+</div>
+<div class="note"><strong>About USDT:</strong> USDT is a digital dollar. Send only to the wallet address we give you in our WhatsApp reply — never to an address from a screenshot or another website. If you are not sure, ask us before sending. Wallet address provided after message; no fake address is shown here.</div>
+
+<h2 id="faq">Questions</h2>
+<p class="sub">Short, honest answers.</p>
+<details><summary>Can I try before I pay?</summary><p>Yes. Every product has a “See demo” link to GitHub. Try it first. Pay only if it is useful for you.</p></details>
+<details><summary>Do I need internet or an account?</summary><p>No. The tools work offline in your browser or on your computer. There is no sign-up and no monthly fee.</p></details>
+<details><summary>Where is my data?</summary><p>On your device only. Nothing is sent to a server. That also means: if you clear your browser data, your entries can be lost — use the backup/export button where the tool has one.</p></details>
+<details><summary>How do I pay?</summary><p>Message us on WhatsApp. We reply with payment details, including a USDT wallet address. Do not send money to any address that did not come from our reply.</p></details>
+<details><summary>What do I get after paying?</summary><p>The product file (a simple zip or single file), start instructions in simple English, and help on WhatsApp if you get stuck setting it up.</p></details>
+<details><summary>Can I share or resell what I buy?</summary><p>You may use it for yourself or your own business. Please do not resell it or give copies to others as your own product.</p></details>
+<details><summary>What if it does not work for me?</summary><p>Message us and tell us what happened. We will help you fix the setup. Because these are digital files, please try the free demo first so you know it fits your need.</p></details>
+<details><summary>Do you build custom tools?</summary><p>Yes — see Services above, or message us with your idea. You get a clear price before work starts.</p></details>
+
+<footer>
+  <p><strong>ADIN</strong> — simple tools, honest labels. Screenshots use demo data.</p>
+  <p>© <span id="year">2026</span> ADIN. Products are for personal or own-business use; no resale.</p>
+</footer>
+</div>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
